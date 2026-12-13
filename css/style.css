@@ -1,0 +1,603 @@
+
+/*** Spinner Start ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+/*** Spinner End ***/
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    transition: 0.5s;
+    z-index: 99;
+}
+
+
+/*** Button Start ***/
+.btn {
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-sm-square {
+    width: 34px;
+    height: 34px;
+}
+
+.btn-md-square {
+    width: 40px;
+    height: 40px;
+}
+
+.btn-lg-square {
+    width: 46px;
+    height: 46px;
+}
+
+.btn-xl-square {
+    width: 56px;
+    height: 56px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-md-square,
+.btn-lg-square,
+.btn-xl-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+}
+
+.btn.btn-primary {
+    color: var(--bs-white);
+    border: none;
+}
+
+.btn.btn-primary:hover {
+    background: var(--bs-dark);
+    color: var(--bs-white);
+}
+
+.btn.btn-light {
+    color: var(--bs-primary);
+    border: none;
+}
+
+.btn.btn-light:hover {
+    color: var(--bs-white);
+    background: var(--bs-primary);
+}
+
+
+.pt-6 {
+    padding-top: 60px;
+}
+
+.ps-6 {
+    padding-left: 60px;
+}
+
+.pe-6 {
+    padding-right: 60px;
+}
+
+.pb-6 {
+    padding-bottom: 60px;
+}
+
+
+.sub-title {
+    font-family: "Edu TAS Beginner", cursive;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+
+.container-fluid {
+    position: relative;
+    border-bottom: 1px solid rgba(0, 0, 0, .08);
+}
+
+@media (min-width: 992px) {
+    .container-fluid::before {
+        content: "";
+        position: absolute;
+        width: 15%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background: var(--bs-dark);
+        z-index: -1;
+    }
+}
+
+@media (max-width: 991px) {
+    .container-fluid {
+        border: none;
+    }
+
+    .container-fluid .header-content,
+    .container-fluid .about-header,
+    .container-fluid .education-header,
+    .container-fluid .experience-header,
+    .container-fluid .skills-header,
+    .container-fluid .service-header,
+    .container-fluid .portfolio-header,
+    .container-fluid .blog-header,
+    .container-fluid .testimonial-header,
+    .container-fluid .contact-header {
+        padding: 25px;
+    }
+
+    .container-fluid .header-img,
+    .container-fluid .about-content,
+    .container-fluid .education-content,
+    .container-fluid .experience-content,
+    .container-fluid .skills-content,
+    .container-fluid .service-content,
+    .container-fluid .portfolio-content,
+    .container-fluid .blog-content,
+    .container-fluid .testimonial-content,
+    .container-fluid .contact-content {
+        padding-left: 0;
+        padding-top: 25px;
+    }
+}
+
+
+/*** Navbar Start ***/
+.nav-section {
+    position: relative;
+}
+
+.nav-section .navbar {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 50%;
+    right: calc(40px - 100%);
+    transform: translateY(-50%);
+    z-index: 99;
+}
+
+.navbar.navbar-light {
+    background: transparent;
+    width: 100%;
+}
+
+.navbar .navbar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .navbar-nav .nav-link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    
+}
+
+.navbar-nav .nav-link span {
+    width: 40px; 
+    height: 40px;
+    margin-right: 8px;
+    border-right: 1px solid rgba(0, 0, 0, .08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--bs-body);
+    transition: 0.5s;
+}
+
+.nav-section .navbar .navbar-nav .nav-item {
+    height: 40px;
+    padding: 0;
+    margin-bottom: 3px;
+    border: 1px solid rgba(0, 0, 0, .08);
+    background: var(--bs-white);
+    color: var(--bs-body);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.5s;
+}
+
+.nav-section .navbar .navbar-nav .nav-item:hover {
+    margin-right: calc(100% + 40px);
+    color: var(--bs-primary);
+}
+/*** Navbar End ***/
+
+
+/*** About Start ***/
+.about-content .about-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-content .about-img .sosial-icon {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -100%;
+    left: 0;
+    padding: 50px;
+    background: rgba(0, 0, 0, .04);
+    transition: 0.5s;
+}
+
+.about-content .about-img:hover .sosial-icon {
+    top: 0;
+}
+/*** About End ***/
+
+
+/*** Education Start ***/
+.education-content .education-item {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .03);
+    transition: 0.5s;
+    z-index: 1;
+}
+
+.education-content .education-item:hover {
+    box-shadow: 0 0 30px rgba(0, 0, 0, .08);
+}
+
+.education-content .education-item::after {
+    content: "";
+    position: absolute;
+    width: 25%;
+    height: 100%;
+    top: 50%;
+    left: 0;
+    padding: 0;
+    transform: translateY(-50%);
+    border: 100px solid;
+    border-color: var(--bs-light) transparent var(--bs-light) var(--bs-light);
+    z-index: -1;
+}
+
+.education-content .education-item::before {
+    content: "";
+    position: absolute;
+    width: 25%;
+    height: 100%;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    border: 100px solid;
+    border-color: var(--bs-light) var(--bs-light) var(--bs-light) transparent;
+    z-index: -1;
+}
+/*** Education End ***/
+
+
+/*** Experience start ***/
+.experience-content .experience-item {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .03);
+    transition: 0.5s;
+    z-index: 1;
+}
+
+.experience-content .experience-item:hover {
+    box-shadow: 0 0 30px rgba(0, 0, 0, .08);
+}
+
+.experience-content .experience-item::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    top: 50%;
+    left: 0;
+    padding: 0;
+    transform: translateY(-50%);
+    border: 100px solid;
+    border-color: var(--bs-light) transparent var(--bs-light) var(--bs-light);
+    z-index: -1;
+
+}
+
+.experience-content .experience-item::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    border: 100px solid;
+    border-color: var(--bs-light) var(--bs-light) var(--bs-light) transparent;
+    z-index: -1;
+}
+/*** Experience End ***/
+
+
+/*** Service start ***/
+.service-content .service-item {
+    box-shadow: 0 0 30px rgba(0, 0, 0, .03);
+    transition: 0.5s;
+}
+
+.service-content .service-item:hover i {
+    color: var(--bs-primary);
+
+}
+
+.service-content .service-item:hover {
+    box-shadow: 0 0 30px rgba(0, 0, 0, .08);
+}
+/*** service End ***/
+
+
+/*** Portfolio Start ***/
+.portfolio-content .portfolio-item .portfolio-img {
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+
+.portfolio-item .portfolio-img .portfolio-img-inner {
+    width: 100%;
+    height: 150px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.portfolio-item .portfolio-img .portfolio-img-inner img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.portfolio-content .portfolio-item .view-img {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.portfolio-content .portfolio-item .portfolio-img .portfolio-img-inner {
+    visibility: hidden;
+    transition: 0.5s;
+}
+
+.portfolio-content .portfolio-item:hover .portfolio-img .portfolio-img-inner {
+    visibility: visible;
+    transform: rotate(-6deg);
+}
+/*** Portfolio End ***/
+
+
+/*** Testimonial Start ***/
+.testimonial-carousel {
+    position: relative;
+    transition: 0.5s;
+}
+
+.testimonial-carousel .testimonial-item {
+    padding: 60px;
+}
+
+.testimonial-carousel .owl-nav .owl-prev {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bs-white);
+    color: var(--bs-primary);
+    transition: 0.5s;
+}
+
+.testimonial-carousel .owl-nav .owl-next {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bs-white);
+    color: var(--bs-primary);
+    transition: 0.5s;
+}
+
+.testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial-carousel .owl-nav .owl-next:hover {
+    background: var(--bs-primary);
+    color: var(--bs-white);
+}
+
+.testimonial-carousel .owl-dots {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 60px 60px 60px;
+    transition: 0.5s;
+}
+
+@media (max-width: 576px) {
+    .testimonial-carousel .owl-dots {
+        justify-content: start;
+    }
+}
+
+.testimonial-carousel .owl-dots .owl-dot img {
+    width: 40px;
+    height: 40px;
+    margin-right: 15px;
+    border: 3px solid var(--bs-white);
+    transition: 0.5s;
+}
+
+.testimonial-carousel .owl-dots .owl-dot.active img {
+    width: 70px;
+    height: 70px;
+    border: 3px solid var(--bs-primary);
+}
+/*** Testimonial End ***/
+
+/*** footer Start ***/
+@media (max-width: 991px) {
+    .container-fluid .footer-content {
+        padding-left: 0;
+    }
+}
+/*** footer End ***/
+
+
+
+
+
+
+
+/* Theme adapted from Naziz's original portfolio */
+:root {
+    --bs-primary: #e6a06e;
+    --bs-dark: #1f1a1a;
+    --bs-light: #312b2b;
+    --bs-white: #3B2F2F;
+    --bs-body-color: #e6dcff;
+    --bs-body-bg: #3B2F2F;
+}
+html { scroll-behavior: smooth; }
+body { background: #3B2F2F !important; color: #e6dcff !important; }
+.container-fluid { background-color: #3B2F2F; border-bottom-color: rgba(230,160,110,.12); }
+.container-fluid::before { background: #1f1a1a !important; }
+.bg-dark, .header-content, .about-header, .education-header, .experience-header,
+.service-header, .portfolio-header, .contact-header, .footer {
+    background: linear-gradient(180deg, #2d2424, #1f1a1a) !important;
+}
+.bg-light, .service-item, .education-item, .experience-item, .contact-content .bg-light,
+.about-img { background: #312b2b !important; color: #e6dcff !important; }
+.text-dark, .text-body, .navbar-nav .nav-link, .navbar-nav .nav-link span { color: #e6dcff !important; }
+h1, h2, h3, h4, h5, h6, p, li, strong, label { color: inherit; }
+.sub-title, .text-primary, .portfolio-content h4 { color: #e6a06e !important; }
+a { color: #e6a06e; }
+a:hover { color: #ffffff; }
+.btn-primary, .bg-primary { background-color: #6F4E37 !important; border-color: #6F4E37 !important; }
+.btn-primary:hover { background-color: #daa37b !important; }
+.nav-section .navbar .navbar-nav .nav-item {
+    background: #2d2424 !important; color: #e6a06e !important;
+    border-color: rgba(230,160,110,.22) !important;
+}
+.navbar-nav .nav-link span { border-right-color: rgba(230,160,110,.2) !important; }
+.project-watch { display: inline-block; margin-top: 8px; font-weight: 600; text-decoration: underline; }
+.portfolio-img, .portfolio-img-inner { height: 220px !important; }
+.portfolio-item .portfolio-img .portfolio-img-inner img {
+    height: 220px !important; object-fit: cover; border-radius: 10px;
+}
+.about-img img, .header-img img { border-radius: 12px !important; object-fit: cover; }
+.header-img .bg-light { background: #312b2b !important; }
+.education-item, .experience-item, .service-item { border: 1px solid rgba(230,160,110,.14); }
+.education-item p, .experience-item p, .service-item p { color: #e6dcff !important; }
+.contact-content a { color: #e6a06e; }
+.footer { color: #e6dcff !important; }
+@media (max-width: 991px) {
+    .nav-section .navbar {
+        position: relative; width: 100%; height: auto; top: auto; right: auto;
+        transform: none; padding: 12px; background: #1f1a1a;
+    }
+    .nav-section .navbar .navbar-nav {
+        flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 6px;
+    }
+    .nav-section .navbar .navbar-nav .nav-item { width: auto; padding: 0 10px; }
+}
+@media (max-width: 576px) {
+    .portfolio-img, .portfolio-img-inner,
+    .portfolio-item .portfolio-img .portfolio-img-inner img { height: 190px !important; }
+}
+
+
+/* Final palette and alignment corrections */
+:root {
+    --bs-primary: #daa37b;
+    --bs-dark: #1f1a1a;
+    --bs-light: #312b2b;
+    --bs-white: #3B2F2F;
+    --bs-body-color: #e6dcff;
+    --bs-body-bg: #3B2F2F;
+}
+html { scroll-behavior: smooth; }
+body { background: #3B2F2F !important; color: #e6dcff !important; }
+.container-fluid { background-color: #3B2F2F !important; }
+.container-fluid::before { background: #1f1a1a !important; }
+.bg-dark, .header-content, .about-header, .education-header, .experience-header,
+.service-header, .portfolio-header, .contact-header, .footer {
+    background: linear-gradient(180deg, #2d2424, #1f1a1a) !important;
+}
+.bg-light, .service-item, .education-item, .experience-item, .contact-content .bg-light {
+    background: #312b2b !important; color: #e6dcff !important;
+}
+.text-dark, .text-body, .navbar-nav .nav-link, .navbar-nav .nav-link span { color: #e6dcff !important; }
+h1, h2, h3, h4, h5, h6, p, li, strong, label { color: inherit; }
+.sub-title, .text-primary, .portfolio-content h4 { color: #daa37b !important; }
+a { color: #daa37b; }
+a:hover { color: #ffffff; }
+.btn-primary, .bg-primary { background-color: #6F4E37 !important; border-color: #6F4E37 !important; }
+.btn-primary:hover { background-color: #daa37b !important; }
+.nav-section .navbar .navbar-nav .nav-item {
+    background: #2d2424 !important; color: #daa37b !important;
+    border-color: rgba(218,163,123,.22) !important;
+}
+.navbar-nav .nav-link span { border-right-color: rgba(218,163,123,.2) !important; }
+.header-content, .about-header, .education-header, .experience-header,
+.service-header, .portfolio-header, .contact-header { padding-left: 2rem !important; }
+.header-content .navbar-brand { max-width: 100%; }
+.header-content h1 { overflow-wrap: break-word; line-height: 1.2; }
+.header-img, .about-content, .education-content, .experience-content,
+.service-content, .portfolio-content, .contact-content, .footer-content {
+    padding-left: 3rem !important; padding-right: 2rem !important;
+}
+.header-img .bg-light { background: #312b2b !important; }
+.header-img img { border-radius: 12px !important; object-fit: cover; }
+.about-content .row { margin-left: 0; margin-right: 0; }
+.about-content .col-12 { max-width: 100%; }
+.education-item, .experience-item, .service-item { border: 1px solid rgba(218,163,123,.14); }
+.education-item p, .experience-item p, .service-item p { color: #e6dcff !important; }
+.contact-content a { color: #daa37b; }
+.footer { color: #e6dcff !important; }
+@media (max-width: 991px) {
+    .header-content, .about-header, .education-header, .experience-header,
+    .service-header, .portfolio-header, .contact-header { padding: 2rem !important; }
+    .header-img, .about-content, .education-content, .experience-content,
+    .service-content, .portfolio-content, .contact-content, .footer-content {
+        padding: 2rem !important;
+    }
+}
+@media (max-width: 576px) {
+    .header-img .row { row-gap: 1.5rem !important; }
+    .header-content h1 { font-size: 2rem; }
+}
